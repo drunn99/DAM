@@ -1,0 +1,9 @@
+Ventana
+- Titulo: Primera Practica Nombre
+- Icono: Un icono sencillo
+- 4 Botones alineados a 20 px en cada esquina.
+- Ventana de 640x480
+- mínimo ancho 320, mínimo alto 240
+- máximo ancho 960, máximo alto 720
+- CanResizeWithGrip
+- Arranca en el centro de la pantalla

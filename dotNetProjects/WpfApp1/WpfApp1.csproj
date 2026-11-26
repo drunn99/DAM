@@ -8,4 +8,12 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="res\icons\aplicacion-de-hoja-de-calculo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="res\icons\aplicacion-de-hoja-de-calculo.png" />
+  </ItemGroup>
+
 </Project>
