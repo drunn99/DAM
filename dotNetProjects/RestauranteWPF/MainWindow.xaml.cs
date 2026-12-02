@@ -19,10 +19,12 @@ namespace RestauranteWPF
     {
 
         decimal btotalPedido = 0;
+        bool descuentoAplicado = false;
         public MainWindow()
         {
             InitializeComponent();
-            
+            abrirCocina(false);
+            cocinaCerrada.IsChecked = true;
         }
 
         public void bocataClick(object sender, RoutedEventArgs e)
@@ -31,36 +33,45 @@ namespace RestauranteWPF
             totalBocata.Text = decimal.Parse(selectedBocata.Tag.ToString(), CultureInfo.InvariantCulture).ToString();
         }
 
-        public void addClick(object sender, RoutedEventArgs e) 
-        {
-            var selectedBocata = lomoQueso.IsChecked == true ? lomoQueso : tortilla.IsChecked == true ? tortilla : pechuga.IsChecked == true ? pechuga : null;
-            //Validaciones:
-            if (cocinaAbierta.IsChecked == true && (selectedBocata != null))
+        public void extrasClick(object sender, RoutedEventArgs e)
+        { 
+            var checkBox = (CheckBox)sender;
+            if (checkBox.IsChecked == true)
             {
-                //Sumar el precio.
-                btotalPedido += getTotalBocata(selectedBocata);
-                totalPedido.Text = btotalPedido.ToString();
-                //Acumular datos del bocadillo en la columna de la derecha.
-                addBocataTextBlock(selectedBocata);
-                //Limpiar formulario.
-                cleanForm(selectedBocata);
+                totalBocata.Text = (decimal.Parse(totalBocata.Text) + decimal.Parse(checkBox.Tag.ToString(), CultureInfo.InvariantCulture)).ToString();
             }
-            else 
+            else
             {
-                MessageBox.Show("La cocina está cerrada o no ha escogido ningún bocadillo.");    
+                totalBocata.Text = (decimal.Parse(totalBocata.Text) - decimal.Parse(checkBox.Tag.ToString(), CultureInfo.InvariantCulture)).ToString();
             }
         }
 
-        public decimal getTotalBocata(RadioButton selectedBocata) 
+        public void addClick(object sender, RoutedEventArgs e)
         {
-            decimal bocata = decimal.Parse(selectedBocata.Tag.ToString(),CultureInfo.InvariantCulture);
+            var selectedBocata = lomoQueso.IsChecked == true ? lomoQueso : tortilla.IsChecked == true ? tortilla : pechuga.IsChecked == true ? pechuga : null;
+            if (cocinaAbierta.IsChecked == true && (selectedBocata != null))
+            {
+                btotalPedido += getTotalBocata(selectedBocata);
+                totalPedido.Text = btotalPedido.ToString();
+                addBocataTextBlock(selectedBocata);
+                cleanForm(selectedBocata);
+            }
+            else
+            {
+                MessageBox.Show("La cocina está cerrada o no ha escogido ningún bocadillo.");
+            }
+        }
+
+        public decimal getTotalBocata(RadioButton selectedBocata)
+        {
+            decimal bocata = decimal.Parse(selectedBocata.Tag.ToString(), CultureInfo.InvariantCulture);
             decimal extras = 0;
             foreach (var item in gridExtras.Children.OfType<DockPanel>())
             {
                 CheckBox checkbox = item.Children.OfType<CheckBox>().FirstOrDefault();
                 if (checkbox.IsChecked == true)
                 {
-                    extras += decimal.Parse(checkbox.Tag.ToString(),CultureInfo.InvariantCulture);
+                    extras += decimal.Parse(checkbox.Tag.ToString(), CultureInfo.InvariantCulture);
                 }
             }
 
@@ -69,13 +80,17 @@ namespace RestauranteWPF
 
         public void addBocataTextBlock(RadioButton selectedBocata)
         {
-            var dp = new DockPanel();
+            string extras = getExtrasString();
+            var dp = new StackPanel();
             panelPedido.Children.Add(dp);
             var tb = new TextBlock { Text = selectedBocata.Content.ToString(), Margin = new Thickness(10) };
+            var tb2 = new TextBlock { Text = extras, Margin = new Thickness(20,5,0,0) };
             dp.Children.Add(tb);
+            dp.Children.Add(tb2);
+
         }
 
-        public void cleanForm(RadioButton selectedBocata) 
+        public void cleanForm(RadioButton selectedBocata)
         {
             selectedBocata.IsChecked = false;
             foreach (var item in gridExtras.Children.OfType<DockPanel>())
@@ -90,5 +105,60 @@ namespace RestauranteWPF
             totalBocata.Text = "0";
         }
 
+        public void abrirCocina(bool abrir)
+        {
+            foreach (var item in tipoBocata.Children.OfType<DockPanel>())
+            {
+                RadioButton radioButton = item.Children.OfType<RadioButton>().FirstOrDefault();
+                radioButton.IsEnabled = abrir;
+            }
+
+            foreach (var item in gridExtras.Children.OfType<DockPanel>())
+            {
+                CheckBox checkbox = item.Children.OfType<CheckBox>().FirstOrDefault();
+                checkbox.IsEnabled = abrir;
+            }
+        }
+
+        public string getExtrasString()
+        {
+            string extras = "";
+            foreach (var item in gridExtras.Children.OfType<DockPanel>())
+            {
+                CheckBox checkbox = item.Children.OfType<CheckBox>().FirstOrDefault();
+                if (checkbox.IsChecked == true)
+                {
+                    extras += $"{checkbox.Content}\n";
+                }
+            }
+
+            return extras;
+        }
+
+        public void abrirCocinaClick(object sender, RoutedEventArgs e)
+        {
+            abrirCocina(true);
+        }
+
+        public void cerrarCocinaClick(object sender, RoutedEventArgs e)
+        {
+            abrirCocina(false);
+        }
+
+        public void descuentoClick(object sender, RoutedEventArgs e)
+        {
+
+            if (discountPwd.Password == "1234" && !descuentoAplicado)
+            {
+                descuentoAplicado = true;
+                totalPedido.Text = (double.Parse(totalPedido.Text) * 0.8).ToString();
+                MessageBox.Show("Se ha aplicado un descuento del 20%");
+            }
+            else {
+                discountPwd.Password = "";
+                MessageBox.Show("Incorrecto, no se ha aplicado ningún descuento");
+            }
+        }
     }
+
 }

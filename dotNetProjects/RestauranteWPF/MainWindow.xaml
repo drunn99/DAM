@@ -5,8 +5,27 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:RestauranteWPF"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="480" Width="800">
     <Grid>
+        <Grid.Background>
+            <DrawingBrush TileMode="Tile" Viewport="0,0,20,20" ViewportUnits="Absolute">
+                <DrawingBrush.Drawing>
+                    <DrawingGroup>
+                        <GeometryDrawing Brush="#FFF8F0E3">
+                            <GeometryDrawing.Geometry>
+                                <RectangleGeometry Rect="0,0,20,20"/>
+                            </GeometryDrawing.Geometry>
+                        </GeometryDrawing>
+                        <GeometryDrawing Brush="#33A0522D">
+                            <GeometryDrawing.Geometry>
+                                <EllipseGeometry Center="10,10" RadiusX="2" RadiusY="2"/>
+                            </GeometryDrawing.Geometry>
+                        </GeometryDrawing>
+                    </DrawingGroup>
+                </DrawingBrush.Drawing>
+            </DrawingBrush>
+        </Grid.Background>
+
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="*"></ColumnDefinition>
             <ColumnDefinition Width="*"></ColumnDefinition>
@@ -14,25 +33,25 @@
 
         <StackPanel Grid.Column="0">
             <DockPanel Margin="0,20,0,20">
-                <TextBlock Text="Cocina: " VerticalAlignment="Center"></TextBlock>
-                <RadioButton VerticalAlignment="Center" Margin="20,0,0,0" GroupName="cocina" x:Name="cocinaAbierta"></RadioButton>
-                <Label Content="Abierto"></Label>
-                <RadioButton VerticalAlignment="Center" Margin="20,0,0,0" GroupName="cocina" x:Name="cocinaCerrada"></RadioButton>
-                <Label Content="Cerrado "></Label>
+                <TextBlock Text="Cocina: " VerticalAlignment="Center" FontWeight="Bold"></TextBlock>
+                <RadioButton VerticalAlignment="Center" Margin="20,0,0,0" GroupName="cocina" x:Name="cocinaAbierta" Click="abrirCocinaClick"></RadioButton>
+                <Label Content="Abierto" FontWeight="Bold"></Label>
+                <RadioButton VerticalAlignment="Center" Margin="20,0,0,0" GroupName="cocina" x:Name="cocinaCerrada" Click="cerrarCocinaClick"></RadioButton>
+                <Label Content="Cerrado" FontWeight="Bold"></Label>
             </DockPanel>
-            <TextBlock Text="Bocadillo:"></TextBlock>
-            <StackPanel Margin="20,20,0,20" x:Name="tipoBocata">
+            <TextBlock Text="Bocadillo:" FontWeight="Bold"></TextBlock>
+            <StackPanel Margin="20,20,0,20" x:Name="tipoBocata"> 
                 <DockPanel>
-                    <RadioButton VerticalAlignment="Center" GroupName="bocadillo" x:Name="lomoQueso" Content="LomoQueso 5€" Tag="5" Click="bocataClick"></RadioButton>
+                    <RadioButton VerticalAlignment="Center" GroupName="bocadillo" x:Name="lomoQueso" Content="LomoQueso 5€" Tag="5" Click="bocataClick" FontWeight="Bold"></RadioButton>
                 </DockPanel>
                 <DockPanel>
-                    <RadioButton VerticalAlignment="Center" GroupName="bocadillo" x:Name="tortilla" Content="Tortilla 5€" Tag="5" Click="bocataClick"></RadioButton>
+                    <RadioButton VerticalAlignment="Center" GroupName="bocadillo" x:Name="tortilla" Content="Tortilla 5€" Tag="5" Click="bocataClick" FontWeight="Bold"></RadioButton>
                 </DockPanel>
                 <DockPanel>
-                    <RadioButton VerticalAlignment="Center" GroupName="bocadillo" x:Name="pechuga" Content="Pechuga 5€" Tag="5" Click="bocataClick"></RadioButton>
+                    <RadioButton VerticalAlignment="Center" GroupName="bocadillo" x:Name="pechuga" Content="Pechuga 5€" Tag="5" Click="bocataClick" FontWeight="Bold"></RadioButton>
                 </DockPanel>
             </StackPanel>
-            <TextBlock Text="Ingredientes Extra: "></TextBlock>
+            <TextBlock Text="Ingredientes Extra: " FontWeight="Bold"></TextBlock>
             <Grid Margin="20,20,0,0" x:Name="gridExtras">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*"></ColumnDefinition>
@@ -46,41 +65,48 @@
                 </Grid.RowDefinitions>
 
                 <DockPanel Grid.Column="0" Grid.Row="0">
-                    <CheckBox x:Name="chkMayo" VerticalAlignment="Center" Content="Mayonesa +1€" Tag="1"></CheckBox>
+                    <CheckBox x:Name="chkMayo" VerticalAlignment="Center" Content="Mayonesa +1€" Tag="1" Click="extrasClick" FontWeight="Bold"></CheckBox>
                 </DockPanel>
                 <DockPanel Grid.Column="0" Grid.Row="1">
-                    <CheckBox x:Name="chkLechu" VerticalAlignment="Center" Content="Lechuga +0,5€" Tag="0.5"></CheckBox>
+                    <CheckBox x:Name="chkLechu" VerticalAlignment="Center" Content="Lechuga +0,5€" Tag="0.5" Click="extrasClick" FontWeight="Bold"></CheckBox>
                 </DockPanel>
                 <DockPanel Grid.Column="0" Grid.Row="2">
-                    <CheckBox x:Name="chkChamp" VerticalAlignment="Center" Content="Champiñoes +0,75€" Tag="0.75"></CheckBox>
+                    <CheckBox x:Name="chkChamp" VerticalAlignment="Center" Content="Champiñoes +0,75€" Tag="0.75" Click="extrasClick" FontWeight="Bold"></CheckBox>
                 </DockPanel>
                 <DockPanel Grid.Column="1" Grid.Row="0">
-                    <CheckBox x:Name="chkTomat" VerticalAlignment="Center" Content="Tomate +0,5€" Tag="0.5"></CheckBox>
+                    <CheckBox x:Name="chkTomat" VerticalAlignment="Center" Content="Tomate +0,5€" Tag="0.5" Click="extrasClick" FontWeight="Bold"></CheckBox>
                 </DockPanel>
                 <DockPanel Grid.Column="1" Grid.Row="1">
-                    <CheckBox x:Name="chkCebo" VerticalAlignment="Center" Content="Cebolla +0,5€" Tag="0.5"></CheckBox>
+                    <CheckBox x:Name="chkCebo" VerticalAlignment="Center" Content="Cebolla +0,5€" Tag="0.5" Click="extrasClick" FontWeight="Bold"></CheckBox>
                 </DockPanel>
                 <DockPanel Grid.Column="1" Grid.Row="2">
-                    <CheckBox x:Name="chkChaka" VerticalAlignment="Center" Content="Chaka +1,5€" Tag="1.5"></CheckBox>
+                    <CheckBox x:Name="chkChaka" VerticalAlignment="Center" Content="Chaka +1,5€" Tag="1.5" Click="extrasClick" FontWeight="Bold"></CheckBox>
                 </DockPanel>
             </Grid>
             <DockPanel Margin="0,20,0,20">
-                <TextBlock Text="Precio Bocadillo: "></TextBlock>
-                <TextBlock x:Name="totalBocata" Text="0"></TextBlock>
-                <TextBlock Text="€"></TextBlock>
+                <TextBlock Text="Precio Bocadillo: " FontWeight="Bold"></TextBlock>
+                <TextBlock x:Name="totalBocata" Text="0" FontWeight="Bold"></TextBlock>
+                <TextBlock Text="€" FontWeight="Bold"></TextBlock>
 
             </DockPanel>
-            <Button Content="Añadir" Width="80" Click="addClick"></Button>
-            <Separator Margin="20,20,20,20"/>
+            <Button Content="Añadir" Width="80" Click="addClick" FontWeight="Bold"></Button>
+            <Separator Margin="10,10,10,10"/>
             <DockPanel>
-                <TextBlock Text="Precio Total:" FontSize="24"></TextBlock>
-                <TextBlock x:Name="totalPedido" Text="0" FontSize="24" Margin="20,0,0,0"></TextBlock>
-                <TextBlock Text="€" FontSize="24"></TextBlock>
+                <TextBlock Text="Precio Total:" FontSize="24" FontWeight="Bold"></TextBlock>
+                <TextBlock x:Name="totalPedido" Text="0" FontSize="24" Margin="20,0,0,0" FontWeight="Bold"></TextBlock>
+                <TextBlock Text="€" FontSize="24" FontWeight="Bold"></TextBlock>
             </DockPanel>
+            <Separator Margin="10,10,10,10"/>
+            <DockPanel>
+                <PasswordBox Width="150" x:Name="discountPwd" Margin="50,0,0,0">
+                </PasswordBox>
+                <Button Content="Aplicar" Width="100" Click="descuentoClick" FontWeight="Bold">
+                </Button>
+            </DockPanel>
+
 
         </StackPanel>
-        <StackPanel Grid.Column="1" x:Name="panelPedido">
-            
+        <StackPanel Grid.Column="1" x:Name="panelPedido" Background="#CCFFFFFF">
         </StackPanel>
     </Grid>
 </Window>
