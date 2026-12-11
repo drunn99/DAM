@@ -22,6 +22,7 @@ import androidx.lifecycle.lifecycleScope
 import com.example.ut4agenda.data.ClavesAjustes
 import com.example.ut4agenda.data.dataStore
 import com.example.ut4agenda.pruebas.PruebaDataStore
+import com.example.ut4agenda.ui.agenda.AgendaScreen
 import com.example.ut4agenda.ui.theme.UT4AgendaTheme
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
@@ -43,28 +44,15 @@ class MainActivity : ComponentActivity() {
         setContent {
             UT4AgendaTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+/*
                     PruebaDataStore(
                         modifier = Modifier.padding(innerPadding)
                     )
+*/
+                    AgendaScreen(onAbrirAjustes = {},modifier = Modifier.padding(innerPadding))
                 }
             }
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    UT4AgendaTheme {
-        Greeting("Android")
     }
 }
 

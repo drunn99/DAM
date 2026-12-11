@@ -1,0 +1,84 @@
+﻿<Window x:Class="Parejas.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Parejas"
+        mc:Ignorable="d"
+        SizeChanged="Window_SizeChanged"
+        Title="MainWindow" Height="600" Width="900">
+    <UniformGrid x:Name="cardGrid" Columns="6" Margin="10" Button.Click="Card_Click">
+        <Button  Margin="5" x:Name="card1">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card2">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card3">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card4">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card5">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card6">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card7">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card8">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card9">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card10">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card11">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+        <Button Margin="5" x:Name="card12">
+            <Grid>
+                <Image Stretch="Fill"/>
+                <Image Source="/res/img/cardBackside.png" Stretch="Fill"/>
+            </Grid>
+        </Button>
+    </UniformGrid>
+</Window>

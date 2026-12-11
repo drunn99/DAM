@@ -53,7 +53,8 @@ public class Ejercicio4FusionFicheros {
     				Juego nuevoJuego = new Juego(
     						Integer.parseInt(gameHashedData.get("ID"))
     						,gameHashedData.get("TITULO")
-    						,Float.parseFloat(gameHashedData.get("PRECIO")));
+    						,Float.parseFloat(gameHashedData.get("PRECIO"))
+					);
     						
     				if(!listaJuegos.contains(nuevoJuego)) {
     					listaJuegos.add(nuevoJuego);

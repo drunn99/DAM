@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="res\img\bulbasaur.jpg" />
+    <None Remove="res\img\cardBackside.jpg" />
+    <None Remove="res\img\cardBackside.png" />
+    <None Remove="res\img\charmander.jpg" />
+    <None Remove="res\img\mew.jpg" />
+    <None Remove="res\img\pidgey.jpg" />
+    <None Remove="res\img\pikachu.jpg" />
+    <None Remove="res\img\squirtle.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="res\img\bulbasaur.jpg" />
+    <Resource Include="res\img\cardBackside.png" />
+    <Resource Include="res\img\charmander.jpg" />
+    <Resource Include="res\img\mew.jpg" />
+    <Resource Include="res\img\pidgey.jpg" />
+    <Resource Include="res\img\pikachu.jpg" />
+    <Resource Include="res\img\squirtle.jpg" />
+  </ItemGroup>
+
+</Project>
