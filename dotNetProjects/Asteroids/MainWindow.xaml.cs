@@ -19,6 +19,12 @@ namespace Asteroids
         public MainWindow()
         {
             InitializeComponent();
+            CompositionTarget.Rendering  += GameLoop;
+
+        private void GameLoop(object sender, EventArgs e)
+        {
+            
         }
+    }
     }
 }

@@ -1,6 +1,6 @@
 package com.example.ut4agenda.ui.ajustes
 
-import AgendaApplication
+import com.example.ut4agenda.AgendaApplication
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
