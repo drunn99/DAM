@@ -38,8 +38,7 @@
               "RelativeToolTip": "Core\\GameState.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T10:42:00.072Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T10:42:00.072Z"
             },
             {
               "$type": "Document",
@@ -49,7 +48,7 @@
               "RelativeDocumentMoniker": "Entities\\GameObject.cs",
               "ToolTip": "D:\\DAM\\dotNetProjects\\Asteroids\\Entities\\GameObject.cs",
               "RelativeToolTip": "Entities\\GameObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T10:41:31.15Z",
               "EditorCaption": ""
@@ -64,8 +63,7 @@
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T09:33:39.646Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T09:33:39.646Z"
             },
             {
               "$type": "Document",
@@ -76,8 +74,7 @@
               "ToolTip": "D:\\DAM\\dotNetProjects\\Asteroids\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-15T09:33:38.834Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T09:33:38.834Z"
             }
           ]
         }

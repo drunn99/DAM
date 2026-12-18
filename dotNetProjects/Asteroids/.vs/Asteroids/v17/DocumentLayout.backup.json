@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "D:\\DAM\\dotNetProjects\\Asteroids\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|d:\\dam\\dotnetprojects\\asteroids\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|d:\\dam\\dotnetprojects\\asteroids\\entities\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|solutionrelative:entities\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|d:\\dam\\dotnetprojects\\asteroids\\core\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|solutionrelative:core\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|d:\\dam\\dotnetprojects\\asteroids\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|d:\\dam\\dotnetprojects\\asteroids\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB9B1E6-7BF8-45B4-BA87-21A80590394E}|Asteroids.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,25 +31,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "D:\\DAM\\dotNetProjects\\Asteroids\\Core\\GameState.cs",
+              "RelativeDocumentMoniker": "Core\\GameState.cs",
+              "ToolTip": "D:\\DAM\\dotNetProjects\\Asteroids\\Core\\GameState.cs",
+              "RelativeToolTip": "Core\\GameState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:42:00.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameObject.cs",
+              "DocumentMoniker": "D:\\DAM\\dotNetProjects\\Asteroids\\Entities\\GameObject.cs",
+              "RelativeDocumentMoniker": "Entities\\GameObject.cs",
+              "ToolTip": "D:\\DAM\\dotNetProjects\\Asteroids\\Entities\\GameObject.cs",
+              "RelativeToolTip": "Entities\\GameObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:41:31.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DAM\\dotNetProjects\\Asteroids\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\DAM\\dotNetProjects\\Asteroids\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T09:33:39.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "D:\\DAM\\dotNetProjects\\Asteroids\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
               "ToolTip": "D:\\DAM\\dotNetProjects\\Asteroids\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-04T07:37:20.514Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\DAM\\dotNetProjects\\Asteroids\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "D:\\DAM\\dotNetProjects\\Asteroids\\MainWindow.xaml.cs",
-              "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T07:37:18.951Z"
+              "WhenOpened": "2026-12-15T09:33:38.834Z",
+              "EditorCaption": ""
             }
           ]
         }

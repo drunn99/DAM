@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.net.DatagramPacket;
 import java.net.DatagramSocket;
 import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 
@@ -21,7 +22,7 @@ public class ServidorHoraUDP {
             while (true) {
                 // 1. Preparar un paquete vacío y esperar a que llegue uno
                 DatagramPacket peticion = new DatagramPacket(buffer, buffer.length);
-                socket.receive(peticion);                       // bloquea hasta recibir
+                socket.receive(peticion);                          // bloquea hasta recibir
 
                 // 2. Leer SOLO los bytes recibidos (getLength), no todo el buffer
                 String texto = new String(peticion.getData(), 0, peticion.getLength(),
@@ -30,6 +31,8 @@ public class ServidorHoraUDP {
 
                 String respuesta = texto.equalsIgnoreCase("HORA")
                         ? LocalTime.now().format(FORMATO)
+                        : texto.equalsIgnoreCase("FECHA")
+                        ? LocalDate.now().toString()
                         : "ERROR Petición desconocida";
 
                 // 3. Responder a la dirección y puerto de quien envió la petición

@@ -13,7 +13,7 @@ public class Cliente {
         this.email = email;
     }
 
-    public Cliente(String ciudad, int id, String nombre, String email) {
+    public Cliente(int id, String ciudad,  String nombre, String email) {
         this.id = id;
         this(ciudad,nombre,email);
     }
@@ -48,5 +48,15 @@ public class Cliente {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    @Override
+    public String toString() {
+        return "Cliente{" +
+                "id=" + id +
+                ", nombre='" + nombre + '\'' +
+                ", ciudad='" + ciudad + '\'' +
+                ", email='" + email + '\'' +
+                '}' + "\n";
     }
 }
